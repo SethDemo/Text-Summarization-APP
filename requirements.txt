@@ -1,4 +1,4 @@
-transfomers==4.57
+transfomers==4.57.1
 torch
 gradio==5.49.1
 pytest
