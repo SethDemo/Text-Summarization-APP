@@ -1,7 +1,7 @@
-name: Syncing to Hugging-Face
-on: 
+name: Sync to Hugging Face hub
+on:
   push:
-  branches: [main]
+    branches: [main]
 
   # to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -10,7 +10,7 @@ jobs:
   sync-to-hub:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v2
         with:
           fetch-depth: 0
       - name: Add remote 
